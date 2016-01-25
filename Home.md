@@ -6,7 +6,7 @@
 <body>
 <h1 id="juanjo"><a name="juanjo" href="#juanjo"></a>Juanjo García</h1>
 
-<h2 id="ofici"><a name="ofici" href="#(daw-edutrainer)"></a>Diseny Gràfic</h2>
+<h2 id="ofici"><a name="ofici" href="#(daw-edutrainer)"></a>Disseny Gràfic</h2>
 
 <h3 id="bio"><a name="bio" href="#bio"></a>Bio</h3>
 
