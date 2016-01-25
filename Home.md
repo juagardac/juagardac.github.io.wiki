@@ -10,9 +10,9 @@
 
 <h3 id="bio">Bio</h3>
 
-<p>Web Analyst-Developer (2010-2016)<br>
-Desktop Analyst-Developer (2003-2008)<br>
-IT Management Engineering Degree (2006)<br>
+<p>Castillo de Elsinor, S. L. (2000-2015) - Dissenyador gràfic i web<br>
+Serveis de l’Espectacle Focus, S. A. - Ajudant de direcció teatral i musical (1998–1999)<br>
+Adagio, S. A. - Tècnic de vendes d'instruments musicals (1991–1995)<br>
 Education Master (2010)<br>
 Enterpreneur (2012-2015)</p>
 
