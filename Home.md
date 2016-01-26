@@ -26,7 +26,7 @@ Conservatori Professional de Música de Tarragona - Professor de piano (1987-198
 <li>CSS3</li>
 <li>Responsive Web Design</li>
 <li>JQuery</li>
-<li>Dreamweer</strong>, Photoshop, InDesign, Illustrator, Premiere, Audition, Encore, Microsoft Office Suite, Quark, FreeHand, Finale (partitures)</li>
+<li>Dreamweaver</strong>, Photoshop, InDesign, Illustrator, Premiere, Audition, Encore, Microsoft Office Suite, Quark, FreeHand, Finale (partitures)</li>
 </ul>
 
 
